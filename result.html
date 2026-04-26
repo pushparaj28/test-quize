@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Quiz Result | CITS CSA Learning Platform</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="stars"></div>
+<div class="orb o1"></div>
+<div class="orb o2"></div>
+<div class="orb o3"></div>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+  <a class="nav-logo" href="index.html">CITS CSA Platform</a>
+  <ul class="nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="quiz.html" class="active">Quiz</a></li>
+    <li><a href="notes.html">Notes</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul>
+  <button class="nav-hamburger" id="navHamburger" aria-label="Menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+<div class="nav-mobile" id="navMobile">
+  <a href="index.html">Home</a>
+  <a href="quiz.html" class="active">Quiz</a>
+  <a href="notes.html">Notes</a>
+  <a href="contact.html">Contact</a>
+</div>
+
+<div class="page-wrap">
+  <div class="result-wrap">
+
+    <!-- HERO -->
+    <div class="result-hero">
+      <span class="result-trophy" id="resTrophy">🏆</span>
+      <div class="result-h1" id="resSubject">Quiz Complete</div>
+      <div class="result-score-big" id="resBigScore">—</div>
+      <div class="result-accuracy" id="resScoreOut">—</div>
+      <div class="result-msg" id="resMsg"></div>
+      <div class="grade-pill grade-A" id="resGrade">A+</div>
+    </div>
+
+    <!-- STATS CARDS -->
+    <div class="result-stats" id="rsRow">
+      <!-- Filled by JS -->
+    </div>
+
+    <!-- BREAKDOWN -->
+    <div class="breakdown-card">
+      <div class="breakdown-title">
+        Topic-wise <span class="gold">Performance</span>
+      </div>
+      <div class="breakdown-body" id="breakdown">
+        <!-- Filled by JS -->
+      </div>
+    </div>
+
+    <div class="glass-card" style="padding:1.5rem;text-align:center;margin-bottom:2rem">
+      <div style="font-size:22px;margin-bottom:0.6rem">Keep improving your score</div>
+      <p style="font-size:14px;color:var(--text2);margin-bottom:1rem">
+        Continue practicing to build consistency and exam confidence.
+      </p>
+      <div class="tags-row" style="justify-content:center">
+        <span class="tag hl">CITS CSA Platform</span>
+        <span class="tag gold-tag">Structured Practice</span>
+        <span class="tag">Progress Tracking</span>
+      </div>
+    </div>
+
+    <!-- BUTTONS -->
+    <div class="result-btns">
+      <button class="btn btn-primary" onclick="retryQuiz()">
+        Retry Same Quiz
+      </button>
+      <button class="btn btn-gold" onclick="window.location.href='quiz.html'">
+        Choose New Subject
+      </button>
+      <button class="btn btn-ghost" onclick="window.location.href='index.html'">
+        Back to Home
+      </button>
+    </div>
+
+  </div>
+</div>
+
+<footer class="footer">
+  © 2026 CITS CSA Learning Platform. All rights reserved.
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

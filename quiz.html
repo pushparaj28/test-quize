@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1.0">
+  <title>Quiz | CITS CSA Learning Platform</title>
+  <meta name="description" content="Take structured CITS CSA quizzes and improve your exam preparation through topic-focused practice.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="stars"></div>
+
+<nav class="navbar">
+  <a class="nav-logo" href="index.html">CITS CSA Platform</a>
+  <ul class="nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="quiz.html" class="active">Quiz</a></li>
+    <li><a href="notes.html">Notes</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul>
+  <button class="nav-hamburger" id="navHamburger" aria-label="Menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+<div class="nav-mobile" id="navMobile">
+  <a href="index.html">Home</a>
+  <a href="quiz.html" class="active">Quiz</a>
+  <a href="notes.html">Notes</a>
+  <a href="contact.html">Contact</a>
+</div>
+
+<div id="subjectModal">
+  <div class="modal-box">
+    <button type="button" class="modal-close-btn" id="subjectModalClose" aria-label="Close subject selection">✕</button>
+    <div class="modal-title">Select a Subject</div>
+    <div class="modal-sub">Choose one subject to start your quiz session</div>
+    <div class="subj-grid" id="modalSubjGrid"></div>
+  </div>
+</div>
+
+<div class="quiz-layout" style="margin-top:64px">
+  <aside class="sidebar" id="sidebar">
+    <div class="sb-header">
+      <div class="sb-subject-label" id="sbSubj">Subject</div>
+      <div class="sb-subject-name" id="sbName">Select to begin</div>
+      <div class="sb-prog-row">
+        <span id="sbDone">0 Done</span>
+        <span id="sbLeft">100 Left</span>
+      </div>
+      <div class="sb-prog-bg">
+        <div class="sb-prog-fill" id="sbFill" style="width:0%"></div>
+      </div>
+    </div>
+    <div class="sb-scroll">
+      <div class="q-number-grid" id="qGrid"></div>
+    </div>
+    <div class="sb-legend">
+      <div class="leg"><div class="leg-dot lc"></div>Correct</div>
+      <div class="leg"><div class="leg-dot lw"></div>Wrong</div>
+      <div class="leg"><div class="leg-dot ls"></div>Skipped</div>
+      <div class="leg"><div class="leg-dot lu"></div>Pending</div>
+    </div>
+  </aside>
+
+  <main class="quiz-main">
+    <div class="quiz-topbar">
+      <div class="tb-left">
+        <span class="tb-badge" id="topBadge">Q 1/100</span>
+        <span class="tb-timer" id="timer">00:00</span>
+        <span class="tb-score" id="liveScore">Correct: 0</span>
+      </div>
+      <button class="btn btn-red" style="padding:7px 16px;font-size:12px;letter-spacing:.5px" onclick="confirmExit()">
+        Exit
+      </button>
+    </div>
+
+    <div class="progress-stats">
+      <div class="ps-item">
+        <span class="ps-num green" id="psCorrect">0</span>
+        <span class="ps-label">Correct</span>
+      </div>
+      <div class="ps-item">
+        <span class="ps-num red" id="psWrong">0</span>
+        <span class="ps-label">Wrong</span>
+      </div>
+      <div class="ps-item">
+        <span class="ps-num" style="color:var(--gold)" id="psSkip">0</span>
+        <span class="ps-label">Skipped</span>
+      </div>
+      <div class="ps-item">
+        <span class="ps-num" style="color:rgba(255,255,255,.5)" id="psLeft">100</span>
+        <span class="ps-label">Pending</span>
+      </div>
+      <div class="ps-item ps-bar-wrap" style="flex:2;border-right:none;min-width:140px">
+        <div class="ps-bar-row">
+          <span id="psBarTxt">0 / 100 Questions</span>
+          <span id="psBarPct">0%</span>
+        </div>
+        <div class="ps-bar-bg">
+          <div class="ps-bar-fill" id="psBarFill" style="width:0%"></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="q-card" id="qCard">
+      <div style="text-align:center;padding:3rem;color:var(--text3)">
+        <div style="font-size:40px;margin-bottom:1rem">Loading...</div>
+        The quiz interface is preparing your session.
+      </div>
+    </div>
+  </main>
+</div>
+
+<button class="mob-sidebar-btn" id="mobSidebarBtn" onclick="toggleSidebar()">☰</button>
+
+<script src="script.js"></script>
+</body>
+</html>

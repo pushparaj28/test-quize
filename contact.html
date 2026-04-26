@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact | CITS CSA Learning Platform</title>
+  <meta name="description" content="Contact the CITS CSA Learning Platform for support and collaboration.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav class="navbar">
+    <a class="nav-logo" href="index.html">CITS CSA Platform</a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="quiz.html">Quiz</a></li>
+      <li><a href="notes.html">Notes</a></li>
+      <li><a href="contact.html" class="active">Contact</a></li>
+    </ul>
+    <button class="nav-hamburger" id="navHamburger" aria-label="Toggle navigation menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <div class="nav-mobile" id="navMobile">
+    <a href="index.html">Home</a>
+    <a href="quiz.html">Quiz</a>
+    <a href="notes.html">Notes</a>
+    <a href="contact.html" class="active">Contact</a>
+  </div>
+
+  <main class="page-wrap">
+    <section class="section">
+      <div class="container contact-layout">
+        <div class="contact-card">
+          <h1 class="section-title">Contact Us</h1>
+          <p class="section-subtext">We are available to support your learning journey.</p>
+          <form class="contact-form" action="#" method="post">
+            <label for="name">Name</label>
+            <input id="name" name="name" type="text" placeholder="Enter your full name" required>
+
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" placeholder="Enter your email address" required>
+
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="6" placeholder="Write your message" required></textarea>
+
+            <button type="submit" class="btn btn-primary">Send Message</button>
+          </form>
+        </div>
+
+        <aside class="contact-card">
+          <h2>Contact Information</h2>
+          <p>Email: hacktag1949@gmail.com</p>
+          <p>Phone:+6396572959</p>
+          <p>Location: India</p>
+          <div class="social-links">
+            <a href="#" aria-label="LinkedIn">LinkedIn</a>
+            <a href="#" aria-label="YouTube">YouTube</a>
+            <a href="#" aria-label="GitHub">GitHub</a>
+          </div>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© 2026 CITS CSA Learning Platform. All rights reserved.</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
